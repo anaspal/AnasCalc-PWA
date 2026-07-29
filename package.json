@@ -1,0 +1,9 @@
+{
+  "name": "anas-calc",
+  "version": "1.0.0",
+  "displayName": "Anas Calc",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo build done"
+  }
+}

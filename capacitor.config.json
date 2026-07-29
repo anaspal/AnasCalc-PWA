@@ -1,0 +1,7 @@
+{
+  "appId": "com.anas.calc",
+  "appName": "Anas Calc",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#0a0a0a"
+}
